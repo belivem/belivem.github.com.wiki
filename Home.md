@@ -31,7 +31,7 @@ GitHub Pages其实也就是一个轻量级的博客的系统，给每个用户�
 ### 5. 使用markdown
 marndown的用法非常简单，虽然有比较坑爹的插入图片方式(_只能插入图片的url，也就意味着若你要插入图片的话，必须先将图片上传，生成url才行_，_在此可以推荐使用CloudApp_)。markdown的用法可参考如下：
 
-［markdown使用](http://sspai.com/25137)
+>markdown使用:http://sspai.com/25137
 
 ### 6. publish
 最后当你使用markdown写完博客的时候，只要publish就可以了
