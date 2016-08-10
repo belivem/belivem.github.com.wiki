@@ -10,26 +10,36 @@ GitHub Pages其实也就是一个轻量级的博客的系统，给每个用户�
 ## 快速搭建Bolgs
 本章讲快速搭建属于个人的博客，主要以图片形式示人：
 
-1. 必须新建一个repo
+### 1. 必须心健一个repo
 
 ![new a repo](https://cl.ly/1K070s430G1f)
 
-2. 对新的repo进行命名，非常重要，一定要是这种形式 yourname.github.com，否则以后访问你自己的博客就有点恼火了！
+### 2. 命名新的repo
+
+非常重要，一定要是这种形式 yourname.github.com，否则以后访问你自己的博客就有点恼火了！
 
 ![name your repo](https://cl.ly/2D293B2Q3N0E)
 
-3. 转换至setting中，选择自动生成博客
+### 3. 转换至setting中，选择自动生成博客
 
 ![setting](https://cl.ly/0I1M081l1C2z)
 
-4. 选择自动生成博客
+### 4. 选择自动生成博客
 
 ![blogs auto](https://cl.ly/1f2O3p3g2b0p)
 
-5. 之后就可以使用markdown了，marndown的用法非常简单，虽然有比较坑爹的插入图片方式(_只能插入图片的url，也就意味着若你要插入图片的话，必须先将图片上传，生成url才行_，_在此可以推荐使用CloudApp_)。markdown的用法可参考如下：
+### 5. 使用markdown
+marndown的用法非常简单，虽然有比较坑爹的插入图片方式(_只能插入图片的url，也就意味着若你要插入图片的话，必须先将图片上传，生成url才行_，_在此可以推荐使用CloudApp_)。markdown的用法可参考如下：
 
 ［markdown使用](http://sspai.com/25137)
 
-6. 最后当你使用markdown写完博客的时候，只要publish就可以了
+### 6. publish
+最后当你使用markdown写完博客的时候，只要publish就可以了
 
+
+## 完结
+在此，关于使用GitHub博客已经讲完了，你会动手为自己自动生成一个博客吗？
+
+>本人的博客地址:http://belivem.github.io
+ 
   
